@@ -1,6 +1,6 @@
 # Database Schema
 
-## ```Users```
+## ```users```
 
 | column name   | data type  | details  |
 | ------------- | ------------- | ----- |
@@ -16,7 +16,7 @@
 * index on ```email, unique: true```
 * index on ```session_token, unique: true```
 
-## ```Questions```
+## ```questions```
 
 | column name   | data type  | details  |
 | ------------- | ------------- | ----- |
@@ -30,7 +30,7 @@
 * ```author_id``` references ```users```
 * index on ```author_id```
 
-## ```Answers```
+## ```answers```
 
 | column name   | data type  | details  |
 | ------------- | ------------- | ----- |
@@ -46,7 +46,7 @@
 * ```question_id```references ```questions```
 * index on ```question_id```
 
-## ```Comments```
+## ```comments```
 
 | column name   | data type  | details  |
 | ------------- | ------------- | ----- |
@@ -62,13 +62,15 @@
 * ```answer_id``` references ```answers```
 * index on ```answer_id```
 
-## ```Topics```
+## ```topic_associations```
 
 | column name   | data type  | details  |
 | ------------- | ------------- | ----- |
 | ```id``` | integer| not null, primary key |
-| ```title``` | string | not null, indexed, unique |
+| ```topic``` | string | not null, indexed, unique |
+| ```question_id```| integer| not null, indexed |
 | ```created_at``` | datetime | not null |
 | ```updated_at``` | datetime | not null |
 
-* index on ```title, unique: true```
+* index on ```[:topic, :question_id], unique: true```
+
