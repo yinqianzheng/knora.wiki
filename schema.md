@@ -67,6 +67,6 @@
 | column name   | data type  | details  |
 | ------------- | ------------- | ----- |
 | ```id``` | integer| not null, primary key |
-| ```body``` | string | not null |
+| ```title``` | string | not null |
 | ```created_at``` | datetime | not null |
 | ```updated_at``` | datetime | not null |
