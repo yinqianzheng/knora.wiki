@@ -1,4 +1,4 @@
 Welcome to the knora wiki!
 
-[Live]
+[Live](https://aws.amazon.com/)
 
