@@ -1,6 +1,6 @@
 Welcome to the knora wiki!
 
-[Live](https://aws.amazon.com/)
+[Live](https://www.google.com/)
 
 * [Schema](https://github.com/yinqianzheng/knora/wiki/schema)
 * [Sample State](https://github.com/yinqianzheng/knora/wiki/sample-state)
