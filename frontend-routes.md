@@ -5,7 +5,7 @@ Components are organized as follows:
             * ```SearchBar```
         * (main components)
 
-The following routes, defined in App, will render main components:
+The following routes, defined in App, will render main components(none matching route will be redirected to "/"):
 
 * ```exact "/"``` - splash page
     * ```loggedIn? FeedContainer: SessionFormContainer``` - user's home page if logged in, otherwise login/signup page 
@@ -24,5 +24,4 @@ The following routes, defined in App, will render main components:
 * ```exact "/profile"```
     * ```ProfileContainer``` - user profile page
 
-None matching route will be redirected to "/"
 
