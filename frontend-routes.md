@@ -7,15 +7,22 @@ Components are organized as follows:
 
 The following routes, defined in App, will render main components:
 
-* ```/``` - splash page
-    * ```SessionForm``` - login/signup page
+* ```exact "/"``` - splash page
+    * ```loggedIn? FeedContainer: SessionFormContainer``` - user's home page if logged in, otherwise login/signup page 
 
-* ```/questions/:id``` - question detail page
-    * ```QuestionForm``` - update/delete current question
-    * ```AnswersList``` - answers of the displayed question
+* ```exact "/questions/create"```
+    * ```CreateQuestionFormContainer``` - form for creating new question
 
-* ```/profile``` - user profile page
-    * ```QuestionsList``` - questions current user asked
-    * ```AnswersList``` - answers current user posted
+* ```exact "/questions/:id"```
+    * ```QuestionShowContainer``` - show question details
 
+
+* ```exact "/questions/:id/edit"```
+    * ```QuestionFormContainer``` - update/delete current question
+    
+
+* ```exact "/profile"```
+    * ```ProfileContainer``` - user profile page
+
+None matching route will be redirected to "/"
 
