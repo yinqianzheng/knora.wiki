@@ -11,9 +11,7 @@
 
 ### ```api_user_follows```
 * ```POST /api/users/:user_id/follows``` - follow a user
-
-### ```api_follow```
-* ```DELETE /api/follows/:id``` - unfollow a user
+* ```DELETE /api/users/:user_id/follows``` - unfollow a user
 
 ### ```api_session```
 * ```POST /api/session``` - log in
@@ -29,9 +27,7 @@
 
 ### ```api_question_question_follows```
 * ```POST /api/questions/:question_id/question_follows``` - follow a question
-
-### ```api_question_follow```
-* ```DELETE /api/question_follows/:id``` - unfollow a question
+* ```DELETE /api/questions/:question_id/question_follows``` - unfollow a question
 
 ### ```questions_answers```
 * ```GET /api/questions/:question_id/answers``` - fetch answers for a question
@@ -64,9 +60,7 @@
 
 ### ```api_topic_topic_follows```
 * ```POST /api/topics/:topic_id/topic_follows``` - follow a topic
-
-### ```api_topic_follow```
-* ```DELETE /api/topics/:topic_id/follows/:id``` - unfollow a topics
+* ```DELETE /api/topics/:topic_id/topic_follows``` - unfollow a topics
 
 ## Custom APIs
 ### ```questions```
