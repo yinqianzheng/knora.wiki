@@ -14,14 +14,13 @@ The following routes, defined in App, will render main components(none matching 
     * ```QuestionShowContainer``` - show question-bundle page
 
 * ```exact "/questions/create"```
-    * ```CreateQuestionFormContainer``` - form for creating new question
+    * ```CreateQuestionFormContainer``` - show modal for create question
 
 * ```exact "/questions/:id/edit"```
     * ```QuestionFormContainer``` - update/delete current question
     
 * ```exact "/topics/:id"```
     * ```TopicContainer``` - show topic page
-
 
 * ```exact "/profile/:id"```
     * ```ProfileContainer``` - user profile page
