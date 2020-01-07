@@ -22,8 +22,6 @@ The following routes, defined in App, will render main components(none matching 
 * ```exact "/topics/:id"```
     * ```TopicContainer``` - show topic page
 
-* ```exact "/profile"```
-    * ```ProfileContainer``` - current user profile page
 
 * ```exact "/profile/:id"```
     * ```ProfileContainer``` - user profile page
