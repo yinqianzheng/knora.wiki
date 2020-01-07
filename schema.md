@@ -59,7 +59,9 @@
 | ```updated_at``` | datetime | not null |
 
 * ```answer_id```references ```answers(id)```
+* index on ```:answer_id```
 * ```user_id```references ```user(id)```
+* index on ```:user_id```
 
 ## ```comments```
 
