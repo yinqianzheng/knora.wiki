@@ -29,7 +29,7 @@
 * ```POST /api/questions/:question_id/question_follows``` - follow a question
 * ```DELETE /api/questions/:question_id/question_follows``` - unfollow a question
 
-### ```questions_answers```
+### ```api_questions_answers```
 * ```GET /api/questions/:question_id/answers``` - fetch answers for a question
 * ```POST /api/questions/:question_id/answers``` - create a answer
 
