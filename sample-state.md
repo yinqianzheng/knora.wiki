@@ -5,6 +5,7 @@
           id:1,
           username:"smith123",
           email:"smith123@abc.com",
+          icon_url: ""
      },
      questions:{
           3:{
