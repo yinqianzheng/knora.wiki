@@ -1,6 +1,6 @@
 Welcome to the knora wiki!
 
-[Live](https://www.google.com/)
+[Live](https://knora.herokuapp.com)
 
 * [Schema](https://github.com/yinqianzheng/knora/wiki/schema)
 * [Sample State](https://github.com/yinqianzheng/knora/wiki/sample-state)
