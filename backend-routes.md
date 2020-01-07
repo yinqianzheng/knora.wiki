@@ -25,7 +25,7 @@
 * ```PATCH /api/questions/:id``` - edit a question
 * ```DELETE /api/questions/:id``` - delete a question
 
-### ```api_question_question_follows```
+### ```api_question_follows```
 * ```POST /api/questions/:question_id/question_follows``` - follow a question
 * ```DELETE /api/questions/:question_id/question_follows``` - unfollow a question
 
@@ -58,7 +58,7 @@
 ### ```api_topic_questions```
 * ```GET /api/topics/:topic_id/questions``` - fetch questions related to the topic
 
-### ```api_topic_topic_follows```
+### ```api_topic_follows```
 * ```POST /api/topics/:topic_id/topic_follows``` - follow a topic
 * ```DELETE /api/topics/:topic_id/topic_follows``` - unfollow a topics
 
