@@ -56,10 +56,11 @@
 | ```created_at``` | datetime | not null |
 | ```updated_at``` | datetime | not null |
 
+* index on ```[:user_id, :answer_id], unique: true```
 * ```answer_id```references ```answers(id)```
 * index on ```:answer_id```
 * ```user_id```references ```user(id)```
-* index on ```:user_id```
+
 
 ## ```comments```
 
