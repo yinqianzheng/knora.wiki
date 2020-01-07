@@ -24,6 +24,7 @@
 | ```id``` | integer| not null, primary key |
 | ```title```| string | not null |
 | ```author_id```| integer | not null, indexed, foreign key |
+| ```num_of_followers``` | integer | not null |
 | ```created_at``` | datetime | not null |
 | ```updated_at``` | datetime | not null |
 
