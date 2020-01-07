@@ -70,11 +70,14 @@
 
 ## Custom APIs
 ### ```questions```
-* ```GET /getRelatedQuestions/:questions_id``` - fetch related questions
-.
-.
-.
+* ```GET /questions/:questions_id/getRelatedQuestions``` - fetch related questions
+* ```GET /questions/:questions_id/getBestAnswer``` - fetch best answer for a questions
+* ```GET /questions/:questions_id/getFollowers``` - fetch followers of the question
 
-### ```answers```
-* ```GET /getBestAnswer/:questions_id``` - fetch best answer for a questions
+### ```users```
+* ```GET /user/:user_id/getFollowers``` - fetch followers of the user
+
+### ```topics```
+* ```GET /topics/:topic_id/getFollowers``` - fetch followers of the topic
+
 
