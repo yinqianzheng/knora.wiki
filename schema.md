@@ -101,7 +101,7 @@
 | ```created_at``` | datetime | not null |
 | ```updated_at``` | datetime | not null |
 
-## ```topic_question_associations```
+## ```topic_questions```
 
 | column name   | data type  | details  |
 | ------------- | ------------- | ----- |
