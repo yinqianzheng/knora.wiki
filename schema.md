@@ -9,7 +9,7 @@
 | ```email``` | string  |   not null, indexed, unique |
 | ```password_digest``` | string | not null |
 | ```session_token``` | string | not null, indexed, unique |
-| ```num_of_followers``` | integer | not null |
+| ```num_of_followers``` | integer | default: 0 |
 | ```created_at``` | datetime | not null |
 | ```updated_at``` | datetime | not null |
 
@@ -24,7 +24,7 @@
 | ```id``` | integer| not null, primary key |
 | ```title```| string | not null |
 | ```author_id```| integer | not null, indexed, foreign key |
-| ```num_of_followers``` | integer | not null |
+| ```num_of_followers``` | integer | default: 0 |
 | ```created_at``` | datetime | not null |
 | ```updated_at``` | datetime | not null |
 
@@ -98,7 +98,7 @@
 | ------------- | ------------- | ----- |
 | ```id``` | integer| not null, primary key |
 | ```topic``` | string | not null, indexed, unique |
-| ```num_of_follower```| integer| not null |
+| ```num_of_follower```| integer| default: 0 |
 | ```created_at``` | datetime | not null |
 | ```updated_at``` | datetime | not null |
 
