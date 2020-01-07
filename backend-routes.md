@@ -1,7 +1,9 @@
-## HTML
+# HTML
 * ```GET /``` ```StaticPagesController#root```
 
-## API Endpoints
+# API Endpoints
+
+## RESTful APIs
 
 ### ```api_users```
 * ```POST /api/users``` - sign up
@@ -65,4 +67,14 @@
 
 ### ```api_topic_follow```
 * ```DELETE /api/topics/:topic_id/follows/:id``` - unfollow a topics
+
+## Custom APIs
+### ```questions```
+* ```GET /getRelatedQuestions/:questions_id``` - fetch related questions
+.
+.
+.
+
+### ```answers```
+* ```GET /getBestAnswer/:questions_id``` - fetch best answer for a questions
 
