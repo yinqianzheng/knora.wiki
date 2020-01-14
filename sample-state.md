@@ -19,7 +19,7 @@
            numOfFollows: 5,
            bestAnswer: {
               id: 2,
-              question_id: 4,
+              questionId: 4,
               author: {
                  id: 5,
                  image_url: "http//...",
