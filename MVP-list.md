@@ -13,10 +13,10 @@ Knora is a clone of Quora, a question-and-answer website where questions are ask
 * Users can edit a question
 * Users can delete a question
 * User can view all questions they asked
-## 4. Answers/comments on answers(2 days)
+## 4. Answers(2 days)
 * Users can add an answer to a question
-* Users can view all answers they posted
-* Users can add a comment to an answer
+* Users can edit the answers they posted
+* Users can delete the answers they posted
 ## 5.  Topics/Tags(1.5 days)
 * Users can add topic(s) to a question
 * Users can remove topic(s) from a question
