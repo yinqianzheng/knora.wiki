@@ -12,7 +12,6 @@ Knora is a clone of Quora, a question-and-answer website where questions are ask
 * Users can add a question
 * Users can edit a question
 * Users can delete a question
-* User can view all questions they asked
 ## 4. Answers(2 days)
 * Users can add an answer to a question
 * Users can edit the answers they posted
